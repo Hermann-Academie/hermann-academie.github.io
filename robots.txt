@@ -1,0 +1,28 @@
+# robots.txt - Hermann Academie
+# A placer à la racine : https://hermann-academie.github.io/robots.txt
+
+# Moteurs de recherche IA et visites à la demande des utilisateurs
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: MistralAI-User
+User-agent: DuckAssistBot
+Allow: /
+
+# Entraînement des modèles (autorisé pour maximiser la présence dans les IA)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: CCBot
+Allow: /
+
+# Moteurs classiques et tous les autres robots
+User-agent: *
+Allow: /
+
+Sitemap: https://hermann-academie.github.io/Tortue-Hermann/sitemap.xml
